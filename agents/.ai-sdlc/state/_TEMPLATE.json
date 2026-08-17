@@ -1,0 +1,48 @@
+{
+  "feature_id": "FEAT-XXX",
+  "execution_id": "",
+  "current_state": "PENDING",
+  "previous_state": "",
+  "required_agents": [],
+  "requirements": [],
+  "acceptance_criteria": [],
+  "dependencies": [],
+  "architecture": {
+    "components_affected": [],
+    "conforms_to_approved_architecture": null,
+    "deviation_requested": false,
+    "notes": ""
+  },
+  "database": {
+    "schema_impact": null,
+    "migration_required": false,
+    "destructive": false,
+    "notes": ""
+  },
+  "api": {
+    "endpoints_affected": [],
+    "contract_version": "v1"
+  },
+  "security": {
+    "sensitivity_classification": "",
+    "controls_required": []
+  },
+  "previous_agent_output": {
+    "agent": "",
+    "summary": "",
+    "artifact_path": ""
+  },
+  "artifacts": [],
+  "tests": [],
+  "findings": [],
+  "approval": {
+    "human_approval_required": false,
+    "trigger": "",
+    "options_proposed": [],
+    "decision": "",
+    "decided_by": "",
+    "decided_at": ""
+  },
+  "history": [],
+  "next_action": ""
+}

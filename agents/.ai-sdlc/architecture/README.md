@@ -1,0 +1,3 @@
+# .ai-sdlc/architecture/
+
+Architecture Agent's output: one `FEAT-XXX.md` per feature, containing the architecture components affected, the `required_agents` determination, API/database mapping, integration boundaries, and explicit conformance statement. Downstream implementation agents treat this file as their scope boundary — implementing beyond what's mapped here without escalation is a policy violation. See `.claude/agents/architecture-agent.md`. This directory also holds the standing cross-feature `AI-009-confidence-mechanism.md` tracking document (not per-feature, since multiple features may depend on it).
